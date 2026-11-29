@@ -1,4 +1,4 @@
-# NewBedwars-x
+# NewBedwars-x - discontinued
 
 A BedWars game built with Go. Players form teams, gather resources, buy gear, and try to destroy their opponents’ beds.
 
